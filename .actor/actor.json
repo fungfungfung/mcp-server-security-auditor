@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "mcp-server-security-auditor",
+  "title": "MCP Server Security, Schema & Token-Cost Auditor (JSON-RPC 2.0)",
+  "description": "Read-only auditor for remote Streamable HTTP MCP servers. Sends strictly benign initialize & tools/list requests to score JSON-RPC 2.0 compliance, tool-schema token bloat, prompt-injection risk wording, safety annotations (readOnlyHint/destructiveHint), CORS posture, and SSRF protection.",
+  "version": "1.0",
+  "meta": { "templateId": "python-start" },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": { "dataset": "./dataset_schema.json" },
+  "dockerfile": "../Dockerfile"
+}

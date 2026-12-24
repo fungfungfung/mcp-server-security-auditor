@@ -1,0 +1,23 @@
+{
+  "title": "MCP Server Security & Token Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "endpoints": {
+      "title": "MCP Endpoint URLs",
+      "type": "array",
+      "description": "Public Streamable HTTP MCP server endpoints to audit (strictly read-only initialize & tools/list probes).",
+      "editor": "stringList",
+      "default": ["https://eu-compliance-suite-api-w9d7.vercel.app/mcp"],
+      "prefill": ["https://eu-compliance-suite-api-w9d7.vercel.app/mcp"]
+    },
+    "timeoutSeconds": {
+      "title": "HTTP Timeout (seconds)",
+      "type": "integer",
+      "minimum": 3,
+      "maximum": 20,
+      "default": 10
+    }
+  },
+  "required": ["endpoints"]
+}

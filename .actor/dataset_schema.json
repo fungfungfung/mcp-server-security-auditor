@@ -1,0 +1,26 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "MCP Security & Token Cost Overview",
+      "transformation": {
+        "fields": ["endpoint", "score", "grade", "protocolVersion", "toolCount", "schemaTokens", "injectionFlags", "corsWildcard", "issuesCount"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "endpoint": { "label": "MCP Endpoint", "format": "link" },
+          "score": { "label": "Score", "format": "number" },
+          "grade": { "label": "Grade", "format": "text" },
+          "protocolVersion": { "label": "Protocol", "format": "text" },
+          "toolCount": { "label": "Tools", "format": "number" },
+          "schemaTokens": { "label": "Schema Tokens", "format": "number" },
+          "injectionFlags": { "label": "Injection Risk", "format": "number" },
+          "corsWildcard": { "label": "CORS *", "format": "boolean" },
+          "issuesCount": { "label": "Issues", "format": "number" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "MCP Security Audit Output",
+  "properties": {
+    "results": { "type": "string", "title": "Audited MCP Servers", "template": "{{links.apiDefaultDatasetUrl}}/items" }
+  }
+}
