@@ -1,5 +1,7 @@
 # MCP Server Security, Schema & Token-Cost Auditor
 
+> **Quick Start ($0 to try):** Strictly read-only (`initialize` + `tools/list` only). Apify Free accounts include **$5/month free credit** (~500 endpoint audits at $0.01/run). Click **Start** on the prefilled endpoint, or use our free browser tools: https://eu-compliance-suite-api-w9d7.vercel.app/mcp-audit & https://eu-compliance-suite-api-w9d7.vercel.app/mcp-config.
+
 **Strictly read-only** pre-screener for remote Streamable HTTP **Model Context Protocol (MCP)** servers (JSON-RPC 2.0).
 
 Sends **only benign `initialize` and `tools/list` probes** (never invokes `tools/call`, never fuzzes, never bypasses auth) to audit:

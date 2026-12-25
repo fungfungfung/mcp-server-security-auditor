@@ -1,5 +1,6 @@
 {
   "title": "MCP Server Security & Token Auditor Input",
+  "description": "Strictly read-only MCP security & token-bloat audit. Apify Free Plan includes $5/month credit (= 500 free endpoint audits at $0.01/endpoint) — click Start right now on the prefilled F Labs MCP demo endpoint!",
   "type": "object",
   "schemaVersion": 1,
   "properties": {
